@@ -1,145 +1,78 @@
-### Hey <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">,
-I'm Sri Sudheera Chitipolu, PhD Candidate in AI. [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sri-sudheera-chitipolu/) 
+<p align="center">
+  <img src="banner.png" width="100%" alt="Sri Sudheera Chitipolu: food, health and artificial intelligence">
+</p>
 
-I am _a  Google Cloud Certified Professional Data Engineer, Databricks Certified Spark Developer Associate 3.0, Tableau certified Desktop Specialist, AWS Certified Cloud Practitioner_ and with around 6 years of experience in data analysis and data visualizations using R, Python, and Tableau with proven experience in leading projects and mentoring junior team members and presentation specialists for World Blockchain Summit 2018.
+<p align="center">
+  <a href="https://www.linkedin.com/in/sri-sudheera-chitipolu/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://scholar.google.com/citations?user=JawOOxAAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0009-0006-9665-6195"><img src="https://img.shields.io/badge/ORCID-profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://medium.com/@schitipolu96"><img src="https://img.shields.io/badge/Medium-articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
 
-I pursued a Master's in Applied Computer Science at NWMSU, USA, with a 4.0/4.0 GPA. I also worked as a Graduate Assistant for the Computer Science Department. Consistently top performer, result-oriented with a positive attitude.
+## 👩🏽‍🔬 About me
 
-<!--
-**sudheera96/sudheera96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **PhD student in Information Technology (Artificial Intelligence)** at the University of the Cumberlands and a **data engineer** who builds healthcare AI that can show its evidence. My research asks a simple question: **when AI tells people what to eat, does it know whether they can actually get that food?**
 
-Here are some ideas to get you started:
+## 🇺🇸 Why this work matters
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+In the United States, [**40.1 million people have diabetes and 115.2 million adults have prediabetes**](https://www.cdc.gov/diabetes/php/data-research/index.html) (CDC). Better food guidance, fair access to healthy food and protected farmland are national priorities I want to help move forward.
 
+| 🥗 Food and health | 🌾 Farmland and energy | 🤖 Trustworthy AI |
+|:--:|:--:|:--:|
+| Diabetes, food access and AI meal advice | Solar development and agrivoltaics on high-quality farmland | Grounded, evidence-linked healthcare AI and FHIR data |
 
--->
+## 🔬 Research
 
+### 🥗 Before AI tells patients what to eat, it needs to know where they live
+A study of diabetes and food access across **11,974 California and Michigan census tracts**, with a pilot audit of AI meal advice.<br>
+📄 [Preprint on medRxiv](https://doi.org/10.64898/2026.11.03.26367208) · 💻 [Code and data](https://github.com/sudheera96/diabetes-food-access-ai)
 
-<img align="right" alt="GIF" src="https://cdn.dribbble.com/users/331265/screenshots/2542587/gabi-d.gif" width="408" height="318" />
+<p align="center">
+  <a href="https://github.com/sudheera96/diabetes-food-access-ai"><img src="https://raw.githubusercontent.com/sudheera96/diabetes-food-access-ai/main/figures/fig1_double_burden_maps.png" width="75%" alt="Census tracts with high diabetes and low food access in California and Michigan"></a>
+</p>
 
+### 🌞 AgriSolar Atlas
+Machine learning on where solar development meets high-quality farmland in California and Michigan, and where agrivoltaics could let both work together.<br>
+🗺️ [Live atlas](https://agrisolar-atlas.vercel.app) · 💻 [Code and data](https://github.com/sudheera96/agrisolar-atlas) · 📝 Manuscript under review
 
-## IDEs/Editors
+<p align="center">
+  <a href="https://github.com/sudheera96/agrisolar-atlas"><img src="https://raw.githubusercontent.com/sudheera96/agrisolar-atlas/main/figures/fig1_pipeline.png" width="90%" alt="AgriSolar Atlas study pipeline"></a>
+</p>
 
+## 🚀 Healthcare AI projects
 
+| Project | What it does |
+|---|---|
+| 🏥 [Healthcare FHIR data platform](https://github.com/sudheera96/healthcare-fhir-modern-data-platform) | Care-gap analytics on synthetic FHIR R4 data with Databricks, dbt, Snowflake and Terraform |
+| 🩺 [KidneyCare RAG](https://github.com/sudheera96/KidneyCare-RAG) | Kidney disease education assistant that answers from fixed documents and shows its sources |
+| 📅 [Everyday Health Agent](https://github.com/sudheera96/everyday-health-agent) | Hackathon prototype that helps people prepare for medical appointments |
+| 📊 [Adaptive healthcare analytics](https://github.com/sudheera96/adaptive-healthcare-analytics) | Hospital quality dashboard that adapts to the user's role and accessibility needs |
 
-*  Visual Studio Code
-*  Jupyter Notebook
-*  PyCharm Community Edition
-*  Databricks Community Edition
-*  Google Colab
+## 📚 Book
 
+**[AI on Call: Real Stories from Healthcare's High-Stakes Bet on Machine Intelligence](https://www.lulu.com/shop/sri-sudheera-chitipolu/ai-on-call/ebook/product-nv5v2ky.html)** (2026)
 
+## 🏅 Certifications
 
-## Publishing
+<p align="center">
+  <a href="https://www.credly.com/users/sri-sudheera-chitipolu"><img src="https://raw.githubusercontent.com/sudheera96/badges/main/16590189412502689960209276019161.png" width="130" alt="Google Cloud Professional Data Engineer (2024)"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/sri-sudheera-chitipolu"><img src="https://raw.githubusercontent.com/sudheera96/badges/main/533d78e9-edb8-4003-aeed-fd3cbad3f0e7.png" width="130" alt="Databricks Certified Associate Developer for Apache Spark 3.0 (2024)"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/f3c16a15-8bc8-4236-94e6-58193dc52f85/public_url"><img src="https://raw.githubusercontent.com/sudheera96/badges/main/aws-certified-cloud-practitioner.png" width="130" alt="AWS Certified Cloud Practitioner"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/19512cec-253f-40ba-892e-b98e196f2c76/public_url"><img src="https://raw.githubusercontent.com/sudheera96/badges/main/tableau-desktop-specialist.png" width="130" alt="Tableau Desktop Specialist"></a>
+</p>
+<p align="center">
+  Google Cloud Professional Data Engineer (2024) · Databricks Spark 3.0 Developer (2024) · AWS Cloud Practitioner · Tableau Desktop Specialist
+</p>
 
-* GitHub Pages 
-* Heroku
+## 🛠️ Tools
 
-
-
-## Technology Stack
-
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Code-R-informational?style=flat&logo=r&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Data%20Analysis-Scikitlearn-informational?style=flat&logo=scikit-learn&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Data%20Analysis-Pandas-informational?style=flat&logo=pandas&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Mathematical%20Operations-NumPy-informational?style=flat&logo=numpy&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Visualization-Tableau-informational?style=flat&logo=tableau&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/ETL-Alteryx-informational?style=flat&logo=etl&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Tools-Kubernetes-informational?style=flat&logo=kubernetes&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Big%20Data-PySpark-informational?style=flat&logo=apache-spark&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Shell%20Data%20Process-PowerShell-informational?style=flat&logo=powershell&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/SQL-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Version%20Control-Git-informational?style=flat&logo=git&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/API%20Development-Postman-informational?style=flat&logo=postman&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Big%20Data-Apache%20Beam-informational?style=flat&logo=apache-beam&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Cloud-AWS-informational?style=flat&logo=amazon-aws&logoColor=white&color=2bbc8a)
-![](https://img.shields.io/badge/Bigdata-Hadoop-informational?style=flat&logo=apache-hadoop&logoColor=white&color=2bbc8a)
-
-
-
-
-
-## Badges
-<img src="https://github.com/sudheera96/badges/blob/main/16590189412502689960209276019161.png" width="180" height="180"><img src="https://raw.githubusercontent.com/sudheera96/badges/main/533d78e9-edb8-4003-aeed-fd3cbad3f0e7.png" width="180" height="180">
-
-
-[![](https://raw.githubusercontent.com/sudheera96/badges/main/tableau-desktop-specialist.png)](https://www.credly.com/badges/19512cec-253f-40ba-892e-b98e196f2c76/public_url) [![AWS Cloud Practitioner](https://raw.githubusercontent.com/sudheera96/badges/main/aws-certified-cloud-practitioner.png)](https://www.credly.com/badges/f3c16a15-8bc8-4236-94e6-58193dc52f85/public_url)
-[![IBM Bigdata Fundamentals](https://raw.githubusercontent.com/sudheera96/badges/main/big-data-foundations-level-1.png)](https://www.credly.com/badges/9ba8d241-5266-4f78-8aa4-5a6f0e6d7d3f/public_url) [![H2o.ai](https://raw.githubusercontent.com/sudheera96/badges/main/badge-8779.png)](https://bcert.me/szgzdqgkg) [![kubernetes,containers](https://raw.githubusercontent.com/sudheera96/badges/main/containers-kubernetes-essentials.png)](https://www.credly.com/badges/bd49b368-20af-4d4a-a051-17baad16ee8d/public_url) [![Tableau Author](https://raw.githubusercontent.com/sudheera96/badges/main/tableau-author.png)](https://www.credly.com/badges/040e8a41-ee21-4e58-801b-7dd02aa31e0d/public_url)
-
-## HackerRank Badges and Certificates
-
-[![](https://raw.githubusercontent.com/nathan-abela/HackerRank-Solutions/master/Badges/sql_5_star.png)](https://www.hackerrank.com/csrisudheera96)
-<a href="https://www.hackerrank.com/certificates/d21abfa16c95">
-    <img src="https://raw.githubusercontent.com/nathan-abela/HackerRank-Solutions/master/Badges/python_basic_skill.png" alt="Python (Basic) Certificate"/>
-</a>
-
-
-## LinkedIn Skill Assessment badge
-:clipboard: Machine Learning
-:clipboard: SQL
-
-## My top open-source projects
-
-<a href="https://github.com/sudheera96/pyspark-textprocessing">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sudheera96&repo=pyspark-textprocessing&show_icons=true&theme=radical" />
-</a>
-
-<a href="https://github.com/sudheera96/abeam_python_Groupby">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sudheera96&repo=abeam_python_Groupby&show_icons=true&theme=radical" />
-</a>
-<a href="https://github.com/sudheera96/shell-data-processing">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sudheera96&repo=shell-data-processing&show_icons=true&theme=radical" />
-</a>
-<a href="https://github.com/sudheera96/sc-wrangle">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sudheera96&repo=sc-wrangle&show_icons=true&theme=radical" />
-</a>
-
-<a href="https://github.com/sudheera96/car-price-prediction">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sudheera96&repo=car-price-prediction&show_icons=true&theme=radical" />
-</a>
-
-<a href="https://github.com/sudheera96/Boat-Database">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sudheera96&repo=Boat-Database&show_icons=true&theme=radical" />
-</a>
-
-## Top projects I've contributed to
-
-<a href="https://github.com/Rajeshwari-Rudra/apache_beam-python">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Rajeshwari-Rudra&repo=apache_beam-python&show_icons=true&theme=radical" />
-</a>
-<br>
-<a href="https://github.com/GUNDUPOOJA/kafka-java-app">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=GUNDUPOOJA&repo=kafka-java-app&show_icons=true&theme=radical" />
-</a>
-
-
-## Github Stats and Trophies
-
-![Sri Sudheera's github stats](https://github-readme-stats.vercel.app/api?username=sudheera96&show_icons=true&theme=radical)
-
-![trophy](https://github-profile-trophy.vercel.app/?username=sudheera96&theme=darkhub&title=MultiLanguage,Repositories,Followers)
-
-
-
-## Find Me elsewhere
-
-[Kaggle](https://www.kaggle.com/srisudheera)
-
-[Tableau Public](https://public.tableau.com/profile/sri1483#!/)
-
-[Credly](https://www.credly.com/users/sri-sudheera-chitipolu)
-
-
-
-
-
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/FHIR_R4-D6336C?style=flat-square" alt="FHIR R4">
+</p>
