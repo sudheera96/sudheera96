@@ -13,9 +13,9 @@
 
 I am a **PhD student in Information Technology (Artificial Intelligence)** at the University of the Cumberlands and a **data engineer** who builds healthcare AI that can show its evidence. My research asks a simple question: **when AI tells people what to eat, does it know whether they can actually get that food?**
 
-## 🇺🇸 Why this work matters
+## 🌎 Why this work matters for the United States
 
-In the United States, [**40.1 million people have diabetes and 115.2 million adults have prediabetes**](https://www.cdc.gov/diabetes/php/data-research/index.html) (CDC). Better food guidance, fair access to healthy food and protected farmland are national priorities I want to help move forward.
+Today, [**40.1 million people have diabetes and 115.2 million adults have prediabetes**](https://www.cdc.gov/diabetes/php/data-research/index.html) (CDC). Better food guidance, fair access to healthy food and protected farmland are national priorities I want to help move forward.
 
 | 🥗 Food and health | 🌾 Farmland and energy | 🤖 Trustworthy AI |
 |:--:|:--:|:--:|
