@@ -52,16 +52,35 @@ Machine learning on where solar development meets high-quality farmland in Calif
 <p align="center">
   <img src="https://github.com/openai.png?size=120" width="56" alt="OpenAI">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/aws.png?size=120" width="56" alt="AWS">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/CALLE-AI.png?size=120" width="56" alt="CALL-E">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/NVIDIA.png?size=120" width="56" alt="NVIDIA">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/google.png?size=120" width="56" alt="Google">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/anthropics.png?size=120" width="56" alt="Anthropic">
 </p>
-<p align="center">I have built in hackathons from OpenAI, AWS, NVIDIA, Google and Anthropic.</p>
+<p align="center">I have joined hackathons involving OpenAI, AWS, CALL-E, NVIDIA, Google and Anthropic. Three projects I submitted:</p>
 
 | | Hackathon | What I built (solo) |
 |:--:|---|---|
-| <img src="https://github.com/aws.png?size=120" width="40" alt="AWS"> | **AWS Agents for Humans** (2026) | [Everyday Health Agent](https://github.com/sudheera96/everyday-health-agent): helps patients prepare for appointments, with an automated safety review |
-| <img src="https://github.com/openai.png?size=120" width="40" alt="OpenAI"> | **OpenAI WebMCP** (2026) | **ClearHealth AI**: lets AI agents search structured claims data and compare procedure prices |
+| <img src="https://github.com/CALLE-AI.png?size=120" width="40" alt="CALL-E"> | **CALL-E: Your Code Is Calling** (2026) | [RDN Intake & Referral Agent](https://devpost.com/software/rdn-intake-referral-agent): a consent-based phone agent that collects nutrition intake and prepares referral summaries for registered dietitians · [Code](https://github.com/sudheera96/awesome-phone-call-agents) |
+| <img src="https://github.com/aws.png?size=120" width="40" alt="AWS"> | **AWS Agents for Humans** (2026) | [Everyday Health Agent](https://devpost.com/software/everyday-health-agent): helps patients prepare for appointments, with an automated safety review · [Code](https://github.com/sudheera96/everyday-health-agent) |
+| <img src="https://github.com/openai.png?size=120" width="40" alt="OpenAI"> | **OpenAI WebMCP** (2026) | [ClearHealth AI](https://devpost.com/software/clearhealth-ai-webmcp-healthcare-price-transparency-agent): lets AI agents search claims and compare procedure prices · [Demo](https://frontend-challenge-1-delta.vercel.app/) · [Code](https://github.com/sudheera96/frontend-challenge-1) |
+
+## 🧑‍⚖️ Peer review
+
+Verified reviewer for three journals (2026), recorded on [ORCID](https://orcid.org/0009-0006-9665-6195):
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JMIR_AI-Reviewer-1f6f5c?style=for-the-badge" alt="Reviewer, JMIR AI">
+  <img src="https://img.shields.io/badge/JMIR_Formative_Research-Reviewer-1f6f5c?style=for-the-badge" alt="Reviewer, JMIR Formative Research">
+  <img src="https://img.shields.io/badge/Online_J_Public_Health_Informatics-Reviewer-1f6f5c?style=for-the-badge" alt="Reviewer, Online Journal of Public Health Informatics">
+</p>
+
+## 🤝 Volunteer work
+
+| | Organization | What I do |
+|:--:|---|---|
+| 🍎 | **Teen Health** (2026 to present) | Pro bono AI solutions consulting in support of its health mission |
+| 🧠 | **Humane Intelligence** (2026 to present) | Volunteer AI researcher, methodology author, editor and reviewer, focused on evaluation and safety of AI in health |
 
 ## 📚 Book
 
