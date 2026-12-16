@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sri-sudheera-chitipolu/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://scholar.google.com/citations?user=JawOOxAAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://orcid.org/0009-0006-9665-6195"><img src="https://img.shields.io/badge/ORCID-profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="https://medium.com/@schitipolu96"><img src="https://img.shields.io/badge/Medium-articles-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://www.linkedin.com/in/sri-sudheera-chitipolu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://scholar.google.com/citations?user=JawOOxAAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0009-0006-9665-6195"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://medium.com/@schitipolu96"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
 
 ## 👩🏽‍🔬 About me
@@ -45,8 +45,23 @@ Machine learning on where solar development meets high-quality farmland in Calif
 |---|---|
 | 🏥 [Healthcare FHIR data platform](https://github.com/sudheera96/healthcare-fhir-modern-data-platform) | Care-gap analytics on synthetic FHIR R4 data with Databricks, dbt, Snowflake and Terraform |
 | 🩺 [KidneyCare RAG](https://github.com/sudheera96/KidneyCare-RAG) | Kidney disease education assistant that answers from fixed documents and shows its sources |
-| 📅 [Everyday Health Agent](https://github.com/sudheera96/everyday-health-agent) | Hackathon prototype that helps people prepare for medical appointments |
 | 📊 [Adaptive healthcare analytics](https://github.com/sudheera96/adaptive-healthcare-analytics) | Hospital quality dashboard that adapts to the user's role and accessibility needs |
+
+## 🏆 Hackathons
+
+<p align="center">
+  <img src="https://github.com/openai.png?size=120" width="56" alt="OpenAI">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/aws.png?size=120" width="56" alt="AWS">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/NVIDIA.png?size=120" width="56" alt="NVIDIA">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/google.png?size=120" width="56" alt="Google">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/anthropics.png?size=120" width="56" alt="Anthropic">
+</p>
+<p align="center">I have built in hackathons from OpenAI, AWS, NVIDIA, Google and Anthropic.</p>
+
+| | Hackathon | What I built (solo) |
+|:--:|---|---|
+| <img src="https://github.com/aws.png?size=120" width="40" alt="AWS"> | **AWS Agents for Humans** (2026) | [Everyday Health Agent](https://github.com/sudheera96/everyday-health-agent): helps patients prepare for appointments, with an automated safety review |
+| <img src="https://github.com/openai.png?size=120" width="40" alt="OpenAI"> | **OpenAI WebMCP** (2026) | **ClearHealth AI**: lets AI agents search structured claims data and compare procedure prices |
 
 ## 📚 Book
 
