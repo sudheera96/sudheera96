@@ -13,7 +13,9 @@
 
 I am a **PhD student in Information Technology (Artificial Intelligence)** at the University of the Cumberlands and a **data engineer** who builds healthcare AI that can show its evidence. My research asks a simple question: **when AI tells people what to eat, does it know whether they can actually get that food?**
 
-## 🌎 Why this work matters for the United States
+**Core skills:** Python · Google Cloud · BigQuery · Databricks · Apache Spark · Snowflake · Kubernetes · FHIR R4 · Retrieval-augmented generation · AI agents
+
+## 🌎 Why this work matters for U.S. health and food access
 
 Today, [**40.1 million people have diabetes and 115.2 million adults have prediabetes**](https://www.cdc.gov/diabetes/php/data-research/index.html) (CDC). Better food guidance, fair access to healthy food and protected farmland are national priorities I want to help move forward.
 
@@ -48,16 +50,6 @@ Machine learning on where solar development meets high-quality farmland in Calif
 | 📊 [Adaptive healthcare analytics](https://github.com/sudheera96/adaptive-healthcare-analytics) | Hospital quality dashboard that adapts to the user's role and accessibility needs |
 
 ## 🏆 Hackathons
-
-<p align="center">
-  <img src="https://github.com/openai.png?size=120" width="56" alt="OpenAI">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/aws.png?size=120" width="56" alt="AWS">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%93%9E_CALL--E-1f6f5c?style=for-the-badge" alt="CALL-E">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/NVIDIA.png?size=120" width="56" alt="NVIDIA">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/google.png?size=120" width="56" alt="Google">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/anthropics.png?size=120" width="56" alt="Anthropic">
-</p>
-<p align="center">I have joined hackathons involving OpenAI, AWS, CALL-E, NVIDIA, Google and Anthropic. Three projects I submitted:</p>
 
 | | Hackathon | What I built (solo) |
 |:--:|---|---|
@@ -96,17 +88,4 @@ Verified reviewer for three journals (2026), recorded on [ORCID](https://orcid.o
 </p>
 <p align="center">
   Google Cloud Professional Data Engineer (2024) · Databricks Spark 3.0 Developer (2024) · AWS Cloud Practitioner · Tableau Desktop Specialist
-</p>
-
-## 🛠️ Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/FHIR_R4-D6336C?style=flat-square" alt="FHIR R4">
 </p>
