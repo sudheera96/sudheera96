@@ -52,7 +52,7 @@ Machine learning on where solar development meets high-quality farmland in Calif
 <p align="center">
   <img src="https://github.com/openai.png?size=120" width="56" alt="OpenAI">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/aws.png?size=120" width="56" alt="AWS">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/CALLE-AI.png?size=120" width="56" alt="CALL-E">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/%F0%9F%93%9E_CALL--E-1f6f5c?style=for-the-badge" alt="CALL-E">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/NVIDIA.png?size=120" width="56" alt="NVIDIA">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/google.png?size=120" width="56" alt="Google">&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/anthropics.png?size=120" width="56" alt="Anthropic">
@@ -61,7 +61,7 @@ Machine learning on where solar development meets high-quality farmland in Calif
 
 | | Hackathon | What I built (solo) |
 |:--:|---|---|
-| <img src="https://github.com/CALLE-AI.png?size=120" width="40" alt="CALL-E"> | **CALL-E: Your Code Is Calling** (2026) | [RDN Intake & Referral Agent](https://devpost.com/software/rdn-intake-referral-agent): a consent-based phone agent that collects nutrition intake and prepares referral summaries for registered dietitians · [Code](https://github.com/sudheera96/awesome-phone-call-agents) |
+| 📞 | **CALL-E: Your Code Is Calling** (2026) | [RDN Intake & Referral Agent](https://devpost.com/software/rdn-intake-referral-agent): a consent-based phone agent that collects nutrition intake and prepares referral summaries for registered dietitians · [Code](https://github.com/sudheera96/awesome-phone-call-agents) |
 | <img src="https://github.com/aws.png?size=120" width="40" alt="AWS"> | **AWS Agents for Humans** (2026) | [Everyday Health Agent](https://devpost.com/software/everyday-health-agent): helps patients prepare for appointments, with an automated safety review · [Code](https://github.com/sudheera96/everyday-health-agent) |
 | <img src="https://github.com/openai.png?size=120" width="40" alt="OpenAI"> | **OpenAI WebMCP** (2026) | [ClearHealth AI](https://devpost.com/software/clearhealth-ai-webmcp-healthcare-price-transparency-agent): lets AI agents search claims and compare procedure prices · [Demo](https://frontend-challenge-1-delta.vercel.app/) · [Code](https://github.com/sudheera96/frontend-challenge-1) |
 
